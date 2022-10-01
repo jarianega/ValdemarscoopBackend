@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValdemarscoopBackend", "ValdemarscoopBackend\ValdemarscoopBackend.csproj", "{F42EC5AE-CE52-4309-A455-791692FA17DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F42EC5AE-CE52-4309-A455-791692FA17DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F42EC5AE-CE52-4309-A455-791692FA17DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F42EC5AE-CE52-4309-A455-791692FA17DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F42EC5AE-CE52-4309-A455-791692FA17DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
