@@ -1,5 +1,6 @@
 
 using Ardalis.ApiEndpoints;
+using Microsoft.AspNetCore.Mvc;
 using ValdemarscoopBackend.Syncronizers;
 
 namespace ValdemarscoopBackend.Endpoints;
@@ -8,6 +9,7 @@ public class SyncronizeShoppingListPost : EndpointBaseAsync
     .WithRequest<SyncronizeShoppingListPostRequest>
     .WithoutResult
 {
+    [HttpPost("syncronize-shopping-list")]
     public override async Task HandleAsync(SyncronizeShoppingListPostRequest request, CancellationToken cancellationToken = new CancellationToken())
     {
         IShoppingListSyncronizer syncronizer;
