@@ -2,7 +2,7 @@ namespace ValdemarscoopBackend.Synchronizers;
 
 public class TestCoopShoppingListSynchronizer : CoopShoppingListSynchronizer
 {
-    protected override string CoopId => "4676d852-bb19-46eb-8a5f-873e2e94b2e3";
+    protected override string CoopId => "ca105ea4-b271-4d9d-a589-5cd1930beb69";
     
-    // kode til at dele test indkøbsliste: ULLYR
+    // kode til at dele test indkøbsliste: TAFSL
 }
