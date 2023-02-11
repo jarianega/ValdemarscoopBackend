@@ -1,28 +1,28 @@
 
 using Ardalis.ApiEndpoints;
 using Microsoft.AspNetCore.Mvc;
-using ValdemarscoopBackend.Syncronizers;
+using ValdemarscoopBackend.Synchronizers;
 
 namespace ValdemarscoopBackend.Endpoints;
 
-public class SyncronizeShoppingListPost : EndpointBaseAsync
+public class SynchronizeShoppingListPost : EndpointBaseAsync
     .WithRequest<SyncronizeShoppingListPostRequest>
     .WithoutResult
 {
-    [HttpPost("syncronize-shopping-list")]
+    [HttpPost("synchronize-shopping-list")]
     public override async Task HandleAsync(SyncronizeShoppingListPostRequest request, CancellationToken cancellationToken = new CancellationToken())
     {
-        IShoppingListSyncronizer syncronizer;
+        IShoppingListSynchronizer synchronizer;
         if(request.DestinationType == DestinationType.Coop){
-            syncronizer = new OurCoopShoppingListSyncronizer();
+            synchronizer = new OurCoopShoppingListSynchronizer();
         } else if(request.DestinationType == DestinationType.CoopTest){
-            syncronizer = new TestCoopShoppingListSyncronizer();
+            synchronizer = new TestCoopShoppingListSynchronizer();
         }
         else
         {
             throw new InvalidOperationException();
         }
-        await syncronizer.SynchronizeShoppingListWithApp(request.Items);
+        await synchronizer.SynchronizeShoppingListWithApp(request.Items);
     }
 }
 

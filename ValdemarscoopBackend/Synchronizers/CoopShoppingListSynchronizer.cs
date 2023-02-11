@@ -1,8 +1,8 @@
 using Flurl.Http;
 
-namespace ValdemarscoopBackend.Syncronizers;
+namespace ValdemarscoopBackend.Synchronizers;
 
-public abstract class CoopShoppingListSyncronizer : IShoppingListSyncronizer
+public abstract class CoopShoppingListSynchronizer : IShoppingListSynchronizer
 {
     protected abstract string CoopId { get; }
     

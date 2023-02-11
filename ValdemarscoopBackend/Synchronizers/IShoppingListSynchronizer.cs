@@ -1,6 +1,6 @@
-namespace ValdemarscoopBackend.Syncronizers;
+namespace ValdemarscoopBackend.Synchronizers;
 
-public interface IShoppingListSyncronizer
+public interface IShoppingListSynchronizer
 {
     Task SynchronizeShoppingListWithApp(List<Item> shoppingList);
 }
